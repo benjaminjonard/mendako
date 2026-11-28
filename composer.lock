@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "075951e474a88fb4dda1e6cf25ea66d4",
+    "content-hash": "793948de8e84aff594dc7f3f1eac8d26",
     "packages": [
         {
             "name": "contao/imagine-svg",

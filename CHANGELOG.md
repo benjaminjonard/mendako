@@ -1,6 +1,42 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## [1.5.0] / 2026-11-28
+### Breaking changes
+- Thumbnails volume is now mandatory, regenerate thumbnails via Administration → Jobs (they stay blank until done) (benjaminjonard)
+  ```diff
+   volumes:
+       - "./volumes/mendako/public/uploads:/uploads"
+  -    - "./volumes/mendako/public/thumbnails:/thumbnails" #Not mandatory
+  +    - "./volumes/mendako/public/thumbnails:/thumbnails"
+  ```
+- PostgreSQL image must be replaced by `pgvector/pgvector:pgXX` (replace XX by your version), then regenerate duplicate detection vectors via Administration → Jobs (benjaminjonard)
+  ```diff
+  - image: postgres:15
+  + image: pgvector/pgvector:pg15
+  ```
+- `APP_SECRET` and `DB_*` env variables are now mandatory when using Docker (benjaminjonard)
+- Docker image now uses FrankenPHP as the web server, with supervisord for background workers, and no longer runs as root (benjaminjonard)
+- Remove the untagged posts page (benjaminjonard)
+
+### Features
+- Add bulk upload page: drag & drop, assign or delete posts in bulk, duplicate flag (benjaminjonard)
+- Add Jobs panel in administration: regenerate vectors and thumbnails, with progress and cancel (benjaminjonard)
+- Add pagination, search, category filter and sorting on tags page (benjaminjonard)
+- Add tag merge (benjaminjonard)
+- Hide empty categories in board tag list, sort boards alphabetically in post form (benjaminjonard)
+- Add env variables `WORKER_PHP_MEMORY_LIMIT`, `FRANKENPHP_WORKERS_NUMBER` and `FRANKENPHP_THREADS_NUMBER` (benjaminjonard)
+
+### Fix
+- Fix suggested tag click ignored when the input contained a longer tag (benjaminjonard)
+- Fix `PHP_TIMEZONE` default value (benjaminjonard)
+
+### Miscellaneous
+- Rework thumbnails handling and duplicate detection (benjaminjonard)
+- Migrate frontend from Webpack Encore to Vite (benjaminjonard)
+- Update to PHP 8.6 (benjaminjonard)
+- Update to Symfony 8.2 and JS dependencies, fix CVEs (benjaminjonard)
+
 ## [1.4.0] / 2026-01-25
 ### Miscellaneous
 - Upgrade PHP to 8.5, Symfony to 8.0 and JS dependencies (benjaminjonard)

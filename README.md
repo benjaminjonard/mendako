@@ -1,7 +1,7 @@
 <p align="center">
 <img src="https://img.shields.io/github/license/benjaminjonard/mendako" />    
     <img src="https://img.shields.io/github/v/release/benjaminjonard/mendako" />
-    <img src="https://img.shields.io/badge/php->=8.5-blue" />
+    <img src="https://img.shields.io/badge/php->=8.6-blue" />
     <img src="https://img.shields.io/badge/postgresql->=15.0-blue" />            
 </p> 
 
@@ -122,7 +122,15 @@ DB_VERSION=18
 | UPLOAD_MAX_FILESIZE                   | Defaults to 20M                              |                                                     |
 | PHP_MEMORY_LIMIT                      | Defaults to 512M                             |                                                     |
 | WORKER_PHP_MEMORY_LIMIT               | Defaults to 2G                               |                                                     |
-| PHP_TZ                          | Your timezone, default to Europe\Paris       | https://www.w3schools.com/php/php_ref_timezones.asp |
+| PHP_TZ                                | Your timezone, defaults to UTC               | https://www.w3schools.com/php/php_ref_timezones.asp |
+| FRANKENPHP_WORKERS_NUMBER             | Defaults to 2                                |                                                     |
+| FRANKENPHP_THREADS_NUMBER             | Defaults to 4                                | Must be strictly greater than FRANKENPHP_WORKERS_NUMBER |
+| APP_THUMBNAILS_FORMAT                 | Empty by default, keeps the original format  | `jpeg`, `png`, `webp`, `avif` or empty              |
+| APP_POST_PER_PAGE                     | Defaults to 20                               |                                                     |
+| APP_INFINITE_SCROLL_POST_PER_PAGE     | Defaults to 50                               |                                                     |
+| APP_ENABLE_METRICS                    | Enable the `/metrics` endpoint, `0` by default | `0` or `1`                                        |
+| PUID                                  | User id running the app, defaults to 1000    |                                                     |
+| PGID                                  | Group id running the app, defaults to 1000   |                                                     |
 
 
 ## Support Mendako
