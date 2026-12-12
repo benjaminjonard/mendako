@@ -193,9 +193,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@symfony/reprise@npm:1.5.0":
-  version: 1.5.0
-  resolution: "@symfony/reprise@npm:1.5.0"
+"@symfony/reprise@npm:1.5.1":
+  version: 1.5.1
+  resolution: "@symfony/reprise@npm:1.5.1"
   dependencies:
     unplugin: "npm:^3.4.0"
   peerDependencies:
@@ -209,7 +209,7 @@ __metadata:
       optional: true
     vite:
       optional: true
-  checksum: 10/efd329c17947fd44c56bb7da1870886335540776e913247d08f5556ec894525be8f336349ae26bfd6359451af519b5269584960f10f65300a130c324af73531b
+  checksum: 10/a1d4f1b30f00ffd45616f867ba71f221d663a02ce5580775baec095f885d24364177be5f34acb783d955c2e1a0810cbdfab0be788cf8f90ee70a7bd6c87fd94e
   languageName: node
   linkType: hard
 
@@ -432,11 +432,11 @@ __metadata:
   resolution: "mendako@workspace:."
   dependencies:
     "@hotwired/stimulus": "npm:3.2.2"
-    "@symfony/reprise": "npm:1.5.0"
+    "@symfony/reprise": "npm:1.5.1"
     bulma: "npm:1.0.4"
     bulma-toast: "npm:2.4.4"
     stimulus-use: "npm:^0.53.1"
-    vite: "npm:8.4.0"
+    vite: "npm:8.4.1"
   languageName: unknown
   linkType: soft
 
@@ -524,7 +524,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.33":
+"postcss@npm:^8.5.34":
   version: 8.5.34
   resolution: "postcss@npm:8.5.34"
   dependencies:
@@ -542,7 +542,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"rolldown@npm:~1.3.2":
+"rolldown@npm:~1.3.4":
   version: 1.3.4
   resolution: "rolldown@npm:1.3.4"
   dependencies:
@@ -712,16 +712,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:8.4.0":
-  version: 8.4.0
-  resolution: "vite@npm:8.4.0"
+"vite@npm:8.4.1":
+  version: 8.4.1
+  resolution: "vite@npm:8.4.1"
   dependencies:
     fsevents: "npm:~2.3.3"
     lightningcss: "npm:^1.33.0"
     napi-windows-process-start-time: "npm:^0.1.0"
     picomatch: "npm:^4.0.7"
-    postcss: "npm:^8.5.33"
-    rolldown: "npm:~1.3.2"
+    postcss: "npm:^8.5.34"
+    rolldown: "npm:~1.3.4"
     tinyglobby: "npm:^0.2.17"
   peerDependencies:
     "@types/node": ^20.19.0 || >=22.12.0
@@ -768,7 +768,7 @@ __metadata:
       optional: true
   bin:
     vite: bin/vite.js
-  checksum: 10/514db40767dd36afb750a9f6c365f293de14a0e5942fc47303e69d67c8b9c04db708cdf07d401459aa0b8fac9bdbc6c051cd602033e354ecc8df1e680d8267d3
+  checksum: 10/27255dcf0ad1ce5e8b53c560160713db1a4a8bf76f6b6469fd0f8a7d3db7ad1cec91a8cb71c1d48c22eec11d568d91a20db8a79f087d1f590159dd3fee617b0c
   languageName: node
   linkType: hard
 
