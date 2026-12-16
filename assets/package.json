@@ -17,6 +17,10 @@
         "bulma-toast": "2.4.4",
         "stimulus-use": "^0.53.1"
     },
+    "resolutions": {
+        "semver": "7.8.6",
+        "tar": "8.0.2"
+    },
     "scripts": {
         "dev": "vite build --mode development",
         "watch": "vite build --mode development --watch",
